@@ -1,6 +1,8 @@
 ## Goal
 From a given word embedding for a word in singular form one should get a word embedding for this word in plural form (e.g. _cat_ -> _cats_).
 
+For achieving this goal, we used pre-trained word embeddings on GoogleNews data set (size = 300) and implemented several architectures of NNs for regression task.
+
 ## Models
 ### Model_1
 ![](https://github.com/BruchesLena/DataSets/blob/master/model1.png?raw=true)
@@ -21,6 +23,8 @@ For all models above: optimizer = Adam(lr=0.01); loss function: "mean_squared_er
 
 ## Results
 Model_2 was tested as the best model.
+
+Test procedure: for each output vector we found 10 closest word embeddings (in GoogleNews data set which was descripted above).
  
 Test set size = **5000** samples. **3514** samples (**70,2%**) have needed wordform in 10 closest vectors; for **606**  samples (**12%**) needed wordform is the closest one.
 
