@@ -22,8 +22,8 @@ For all models above: optimizer = Adam(lr=0.01); loss function: "mean_squared_er
 ## Results
 Model_2 was tested as the best model.
  
-Test set size = **5000** samples. **3514** samples (~**70,2%**) have needed wordform in 10 closest vectors; for **606**  samples (~**12%**) needed wordform is the closest one.
+Test set size = **5000** samples. **3514** samples (**70,2%**) have needed wordform in 10 closest vectors; for **606**  samples (**12%**) needed wordform is the closest one.
 
 Analyzing the errors one can notice that most cases are the wordforms which are rarely used in plural forms (e.g. _moonlight_ - _moonlights_).
 
-Another test: we chose only wordforms which appear in Brown Corpus at least 1 time. Thus test set size = **974** samples. **821** samples (~**84,3%**) have needed wordform in 10 closest vectors; for **285** samples (~**29,2%**) needed wordform is the closest one.
+Another test: we chose only wordforms which appear in Brown Corpus at least 1 time. Thus test set size = **974** samples. **821** samples (**84,3%**) have needed wordform in 10 closest vectors; for **285** samples (**29,2%**) needed wordform is the closest one.
