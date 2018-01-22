@@ -4,7 +4,7 @@ Given an attribute (adjective in all our cases) and a set of nouns (3-5 nouns). 
 ## Solution_1 (based on similarity)
 For all nouns in the given set we compute a cosine similarity with the given attribute. The closest noun is considered to have this attribute.
 ### Results
-Precision = about **77%**.
+Correct: **155**/**200** (**77,5**%).
 
 ## Solution_2 (perceptron)
 ...
